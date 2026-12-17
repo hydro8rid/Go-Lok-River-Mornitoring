@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>สถานการณ์น้ำ โครงการปรับปรุงปากแม่น้ำโก-ลก</title>
+<meta name="description" content="ระดับน้ำ ปริมาณน้ำ และปริมาณฝนราย 15 นาที สถานีในลุ่มน้ำโก-ลก จากระบบโทรมาตร กรมชลประทาน">
+<link rel="icon" type="image/jpeg" href="img/rid.jpg">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+<style>
+.langbtn{margin-top:4px;align-self:flex-end;border:1px solid #bfe0f0;background:#fff;color:var(--brand-deep);border-radius:999px;padding:2px 12px;font:600 12.5px/1.6 inherit;cursor:pointer}
+.langbtn:hover{background:var(--brand-deep);color:#fff}
+@media(max-width:640px){.langbtn{align-self:auto;margin:0 0 0 auto}}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="hwrap">
+    <div class="logos">
+      <img src="img/rid.jpg" alt="ตรากรมชลประทาน" width="72" height="56">
+      <span class="lsep" aria-hidden="true"></span>
+      <img src="img/malaysia.jpg" alt="ตราแผ่นดินมาเลเซีย" width="72" height="56">
+    </div>
+    <div class="org"><b id="orgName">คณะทำงานประเมินผลการสำรวจร่วมโครงการปรับปรุงปากแม่น้ำโก-ลก</b><span id="orgSub">จัดทำโดย ศูนย์อุทกวิทยาชลประทานภาคใต้ สำนักบริหารจัดการน้ำและอุทกวิทยา กรมชลประทาน</span></div>
+    <div class="stamp"><span class="lbl">ข้อมูลล่าสุด</span><b id="dataTime">–</b><span id="pubTime"></span><span id="live" class="live on">อัปเดตอัตโนมัติ</span><button type="button" class="langbtn" id="langBtn" data-notr>EN</button></div>
+  </div>
+  <div class="accent" aria-hidden="true"></div>
+  <div class="tabbar"><nav class="tabs" id="tabs">
+    <a href="#/" data-r="home">ภาพรวม</a>
+    <a href="#/map" data-r="map">แผนที่</a>
+    <a href="#/basins" data-r="basins">สรุปรายพื้นที่</a>
+    <a href="#/stations" data-r="stations">ระดับน้ำ–ปริมาณน้ำ</a>
+    <a href="#/compare" data-r="compare">เปรียบเทียบกราฟ</a>
+    <a href="#/rain" data-r="rain">ฝนราย 15 นาที</a>
+    <a href="#/about" data-r="about">คำอธิบาย</a>
+  </nav></div>
+</header>
+<main id="view"><div class="empty">กำลังโหลดข้อมูลจากระบบโทรมาตร…</div></main>
+<footer><div class="fwrap"><div class="flogos"><img src="img/rid.jpg" alt="" width="44" height="34"><img src="img/malaysia.jpg" alt="" width="44" height="34"></div><div id="foot"></div></div></footer>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="geo.js"></script>
+<script src="i18n.js"></script>
+<script src="snapshot.js"></script>
+<script src="golok.js"></script>
+<script>GOLOK.i18nStart();</script>
+<script src="app.js"></script>
+</body>
+</html>
